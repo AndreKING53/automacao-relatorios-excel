@@ -35,7 +35,7 @@ Empresas e comércios que controlam vendas em várias planilhas separadas costum
 
 bash
 
-git clone https://github.com/SEU-USUARIO/automacao-relatorios-excel.git
+git clone https://github.com/AndreKING53/automacao-relatorios-excel.git
 cd automacao-relatorios-excel
 
 Use o código com cuidado.
